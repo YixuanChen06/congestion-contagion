@@ -1,0 +1,2 @@
+observations/*.bin binary
+*.yml text eol=lf
